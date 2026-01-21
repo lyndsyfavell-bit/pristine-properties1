@@ -1,0 +1,531 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pristine Properties | Holiday Home Cleaning Services</title>
+  <meta name="description" content="Pristine Properties provides reliable holiday home cleaning and Airbnb turnovers across Busselton, Dunsborough, Yallingup, Eagle Bay and surrounds. Linen service and consumables restock available. Call or request a quote." />
+
+  <style>
+    :root{
+      --bg:#070a10;
+      --card:#0f1624;
+      --text:#f2f6ff;
+      --muted:#a7b4c6;
+      --line:rgba(255,255,255,.10);
+      --gold1:#f6d77b;
+      --gold2:#caa23b;
+      --ok:#34d399;
+      --shadow: 0 18px 60px rgba(0,0,0,.55);
+      --radius: 18px;
+      --max: 1120px;
+      --ring: rgba(246,215,123,.28);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:
+        radial-gradient(1200px 800px at 12% -10%, rgba(202,162,59,.18), transparent 60%),
+        radial-gradient(1000px 700px at 90% 10%, rgba(246,215,123,.10), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px}
+
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(7,10,16,.70);
+      border-bottom: 1px solid var(--line);
+    }
+    nav{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+      max-width:var(--max); margin:0 auto; padding:14px 22px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      font-weight:900;
+      letter-spacing:.2px;
+      min-width: 220px;
+    }
+    .brand img{
+      height:46px;
+      width:auto;
+      border-radius: 14px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      padding:6px;
+      box-shadow: 0 14px 36px rgba(0,0,0,.35);
+    }
+    .brand .name{display:flex; flex-direction:column}
+    .brand .name span:first-child{font-size:14px; opacity:.95}
+    .brand .name span:last-child{font-size:12px; color:var(--muted); font-weight:800}
+
+    .links{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    .links a{
+      text-decoration:none; color:var(--muted);
+      font-weight:700; font-size:14px;
+      padding:8px 10px; border-radius:12px;
+    }
+    .links a:hover{color:var(--text); background: rgba(255,255,255,.06)}
+
+    .cta{
+      background: linear-gradient(135deg, rgba(246,215,123,.95), rgba(202,162,59,.95));
+      color:#141007; border:none;
+      padding:10px 14px; border-radius:14px;
+      font-weight:900; cursor:pointer;
+      box-shadow: 0 18px 46px rgba(246,215,123,.10);
+      text-decoration:none;
+      display:inline-flex; align-items:center; gap:8px;
+      white-space:nowrap;
+    }
+    .cta:hover{filter:brightness(1.02)}
+    .ghost{
+      background: transparent;
+      border:1px solid rgba(255,255,255,.14);
+      padding:10px 14px; border-radius:14px;
+      font-weight:900;
+      color:var(--text);
+      text-decoration:none;
+      display:inline-flex; align-items:center; gap:8px;
+    }
+    .ghost:hover{border-color: rgba(255,255,255,.28); box-shadow: 0 0 0 6px var(--ring)}
+
+    .hero{
+      padding:48px 0 18px;
+      display:grid; gap:22px;
+      grid-template-columns: 1.15fr .85fr;
+      align-items:center;
+    }
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr; padding-top:26px}
+      .links{display:none}
+    }
+
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+      border-radius:999px;
+      color:var(--muted);
+      font-weight:800;
+      width:max-content;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: var(--ok);
+      box-shadow: 0 0 0 6px rgba(52,211,153,.12);
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(34px, 4.2vw, 56px);
+      line-height:1.05;
+      letter-spacing:-.8px;
+    }
+    .lead{color:var(--muted); font-size:18px; max-width:62ch}
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .heroCard{padding:18px}
+    .mini{
+      padding:14px;
+      background: rgba(15,22,36,.72);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      margin-bottom:12px;
+    }
+    .mini strong{display:block; font-size:14px; margin-bottom:3px}
+    .mini span{color:var(--muted); font-size:13px}
+
+    section{padding:40px 0}
+    .sectionTitle{
+      display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap;
+      margin-bottom:14px;
+    }
+    h2{margin:0; font-size:26px}
+    .hint{color:var(--muted); font-weight:800}
+
+    .grid3{display:grid; grid-template-columns: repeat(3,1fr); gap:14px}
+    @media (max-width: 920px){.grid3{grid-template-columns:1fr}}
+
+    .service{padding:16px}
+    .service h3{margin:8px 0 6px; font-size:16px}
+    .service p{margin:0; color:var(--muted)}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px; font-weight:900;
+      padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      width:max-content;
+    }
+    .tag b{color:var(--gold1)}
+
+    .twoCol{display:grid; grid-template-columns: 1fr 1fr; gap:14px}
+    @media (max-width: 920px){.twoCol{grid-template-columns:1fr}}
+
+    .pricing{padding:18px}
+    .price{font-size:34px; font-weight:950; letter-spacing:-.5px; margin:8px 0}
+    .price small{font-size:14px; font-weight:900; color:var(--muted)}
+    ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+
+    .form{padding:18px}
+    label{display:block; font-weight:900; margin:10px 0 6px}
+    input, textarea, select{
+      width:100%;
+      background: rgba(15,22,36,.72);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 14px;
+      padding:12px 12px;
+      color:var(--text);
+      outline:none;
+    }
+    input:focus, textarea:focus, select:focus{box-shadow: 0 0 0 6px var(--ring); border-color: rgba(246,215,123,.35)}
+    textarea{min-height:110px; resize:vertical}
+
+    footer{padding:22px 0 44px; color:var(--muted); font-size:13px}
+    .split{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+    .badges{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    .badge{
+      padding:8px 10px;
+      border-radius:999px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+      color:var(--muted);
+      font-weight:900;
+      font-size:12px;
+    }
+    .small{font-size:12px; color:var(--muted); font-weight:800}
+    .areaBox{padding:14px}
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="brand">
+        <img src="1000009851.png" alt="Pristine Properties logo" />
+        <div class="name">
+          <span>Pristine Properties</span>
+          <span>Holiday Home Cleaning Services</span>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Prices</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact">Quote</a>
+      </div>
+
+      <a class="cta" href="#contact">Get a Quote →</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="pill"><span class="dot"></span> Airbnb & holiday rental turnovers • Linen option • Consumables restock</div>
+        <h1>Guest-ready cleans that look 5-star, every time.</h1>
+        <p class="lead">
+          <strong>Pristine Properties</strong> specialises in holiday home cleaning across Busselton, Dunsborough,
+          Yallingup, Eagle Bay and surrounds — with reliable scheduling, consistent standards, and optional linen +
+          consumables restock so your property stays beautifully presented.
+        </p>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:18px;">
+          <a class="cta" href="#contact">Request a Quote</a>
+          <a class="ghost" href="tel:+61404169257">Call/Text: 0404 169 257</a>
+          <a class="ghost" href="mailto:lyndsyfavell@gmail.com">Email</a>
+        </div>
+
+        <div class="badges">
+          <div class="badge">✅ Checklist clean</div>
+          <div class="badge">✅ Same-day turnovers (when available)</div>
+          <div class="badge">✅ Linen option</div>
+          <div class="badge">✅ Consumables restock</div>
+        </div>
+      </div>
+
+      <div class="card heroCard">
+        <div class="mini">
+          <strong>Turnover Cleaning</strong>
+          <span>Bathrooms, kitchen, floors, bedrooms, mirrors/glass, bins, and presentation reset.</span>
+        </div>
+        <div class="mini">
+          <strong>Linen service (optional)</strong>
+          <span>Strip beds, remake, launder, fold, and restock linen sets.</span>
+        </div>
+        <div class="mini">
+          <strong>Consumables restock (optional)</strong>
+          <span>You supply items (TP, bin liners, coffee, shampoo etc.) — we restock and notify when low.</span>
+        </div>
+        <div class="mini" style="margin-bottom:0;">
+          <strong>Owner updates</strong>
+          <span>Optional photos + quick maintenance notes after each clean.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sectionTitle">
+        <h2>Services</h2>
+        <div class="hint">Holiday rental specialists</div>
+      </div>
+
+      <div class="grid3">
+        <div class="card service">
+          <div class="tag"><b>★</b> Most booked</div>
+          <h3>Holiday Home Turnover</h3>
+          <p>Full clean + reset between guests so your property feels fresh and welcoming.</p>
+          <ul>
+            <li>Bathrooms + kitchen detailed</li>
+            <li>Vacuum + mop + surfaces</li>
+            <li>Mirrors/glass polish + bins</li>
+          </ul>
+        </div>
+
+        <div class="card service">
+          <div class="tag"><b>🧺</b> Optional</div>
+          <h3>Linen & Laundry</h3>
+          <p>We can manage bedding & towels so you don’t have to coordinate it.</p>
+          <ul>
+            <li>Strip & remake beds</li>
+            <li>Towels + tea towels</li>
+            <li>Restock linen sets</li>
+          </ul>
+        </div>
+
+        <div class="card service">
+          <div class="tag"><b>🧴</b> Optional</div>
+          <h3>Consumables Restock</h3>
+          <p>Keep the “guest essentials” topped up without you having to check every turnover.</p>
+          <ul>
+            <li>You supply items (or we can shop by request)</li>
+            <li>We restock to your checklist</li>
+            <li>We notify when supplies are low</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="sectionTitle">
+        <h2>Our turnover process</h2>
+        <div class="hint">Consistent, checklist-based</div>
+      </div>
+
+      <div class="twoCol">
+        <div class="card service">
+          <h3>1) Arrival + quick check</h3>
+          <p>We walk through, note any issues, and get straight into the reset.</p>
+          <ul>
+            <li>Report maintenance concerns</li>
+            <li>Photo updates on request</li>
+            <li>Check supplies (if restock selected)</li>
+          </ul>
+        </div>
+        <div class="card service">
+          <h3>2) Clean + presentation finish</h3>
+          <p>We clean top-to-bottom, then finish with a guest-ready presentation touch.</p>
+          <ul>
+            <li>Fresh, hotel-style bathrooms</li>
+            <li>Kitchen sparkle + smells clean</li>
+            <li>Linen reset + consumables restock (optional)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="sectionTitle">
+        <h2>Pricing</h2>
+        <div class="hint">Clear “from” pricing (final quote depends on size + condition)</div>
+      </div>
+
+      <div class="grid3">
+        <div class="card pricing">
+          <div class="tag"><b>$</b> From</div>
+          <h3>Standard Turnover</h3>
+          <div class="price">$160 <small>/ clean</small></div>
+          <ul>
+            <li>Ideal for 1–2 bedroom properties</li>
+            <li>Checklist clean + presentation finish</li>
+            <li>Bins, mirrors/glass, floors, bathrooms, kitchen</li>
+          </ul>
+        </div>
+
+        <div class="card pricing">
+          <div class="tag"><b>🧺</b> Add-on</div>
+          <h3>Linen Service</h3>
+          <div class="price">$60 <small>/ set</small></div>
+          <ul>
+            <li>Strip beds + remake</li>
+            <li>Launder + fold towels/linen</li>
+            <li>Multiple rooms supported</li>
+          </ul>
+        </div>
+
+        <div class="card pricing">
+          <div class="tag"><b>🧴</b> Add-on</div>
+          <h3>Consumables Restock</h3>
+          <div class="price">$25 <small>/ turnover</small></div>
+          <ul>
+            <li>Restock to your checklist</li>
+            <li>You supply essentials (or shop by request)</li>
+            <li>Notify when supplies are low</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="twoCol" style="margin-top:14px;">
+        <div class="card pricing">
+          <div class="tag"><b>✨</b> From</div>
+          <h3>Deep Reset Clean</h3>
+          <div class="price">$350 <small>/ property</small></div>
+          <ul>
+            <li>Seasonal refresh or new listing setup</li>
+            <li>Skirting, doors, switches, build-up focus</li>
+            <li>Add-ons available (oven, inside cupboards)</li>
+          </ul>
+        </div>
+
+        <div class="card pricing">
+          <div class="tag"><b>🏡</b> From</div>
+          <h3>Large Property Turnover</h3>
+          <div class="price">$240 <small>/ clean</small></div>
+          <ul>
+            <li>Best for 3–4+ bedrooms</li>
+            <li>Based on layout + condition</li>
+            <li>Ask for a fixed rate per property</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="small" style="margin-top:12px;">
+        Note: Prices are a guide. Final quote depends on bedrooms/bathrooms, condition, and time required.
+      </p>
+    </section>
+
+    <section id="areas">
+      <div class="sectionTitle">
+        <h2>Service areas</h2>
+        <div class="hint">South West WA</div>
+      </div>
+
+      <div class="card areaBox">
+        <p style="margin:0;color:var(--muted);">
+          <strong style="color:var(--text);">Busselton • Dunsborough • Yallingup • Eagle Bay</strong> and surrounds.
+          <br><span class="small">Not sure if you’re in range? Text us and we’ll confirm.</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="sectionTitle">
+        <h2>Request a quote</h2>
+        <div class="hint">Fast reply</div>
+      </div>
+
+      <div class="twoCol">
+        <div class="card form">
+          <form onsubmit="return sendEmail(event)">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required />
+
+            <label for="contactInfo">Phone or Email</label>
+            <input id="contactInfo" name="contactInfo" placeholder="Best way to reach you" required />
+
+            <label for="service">Service</label>
+            <select id="service" name="service">
+              <option>Holiday home turnover</option>
+              <option>Holiday home turnover + linen</option>
+              <option>Holiday home turnover + restock</option>
+              <option>Holiday home turnover + linen + restock</option>
+              <option>Deep reset clean</option>
+              <option>Other</option>
+            </select>
+
+            <label for="details">Property details</label>
+            <textarea id="details" name="details" placeholder="Bedrooms/bathrooms, suburb, preferred dates, linen needs, restock list, any notes"></textarea>
+
+            <button class="cta" type="submit">Send Quote Request →</button>
+            <p class="small" style="margin:10px 0 0;">
+              This opens your email app with the message pre-filled.
+            </p>
+          </form>
+        </div>
+
+        <div class="card service">
+          <h3>Contact</h3>
+          <p style="color:var(--muted); margin-top:0;">
+            Call, text, or email anytime and we’ll get back to you as soon as possible.
+          </p>
+          <ul>
+            <li><strong style="color:var(--text);">Phone:</strong> <a href="tel:+61404169257">0404 169 257</a></li>
+            <li><strong style="color:var(--text);">Email:</strong> <a href="mailto:lyndsyfavell@gmail.com">lyndsyfavell@gmail.com</a></li>
+            <li><strong style="color:var(--text);">Areas:</strong> Busselton, Dunsborough, Yallingup, Eagle Bay + surrounds</li>
+          </ul>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+            <a class="cta" href="tel:+61404169257">Call Now</a>
+            <a class="ghost" href="sms:+61404169257">Text</a>
+            <a class="ghost" href="mailto:lyndsyfavell@gmail.com">Email</a>
+          </div>
+
+          <p class="small" style="margin-top:14px;">
+            Want us to do the shopping for consumables? We can add this by request (charges apply).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="split">
+        <div>
+          <strong style="color:var(--text);">Pristine Properties</strong><br/>
+          <span>Holiday Home Cleaning Services • Turnovers • Linen • Consumables Restock</span>
+        </div>
+        <div class="small">© <span id="year"></span> Pristine Properties. All rights reserved.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const BUSINESS_EMAIL = "lyndsyfavell@gmail.com";
+
+    function sendEmail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contactInfo').value.trim();
+      const service = document.getElementById('service').value;
+      const details = document.getElementById('details').value.trim();
+
+      const subject = encodeURIComponent(`Quote Request - ${service}`);
+      const body = encodeURIComponent(
+        `Hi Pristine Properties,\n\n` +
+        `My name: ${name}\n` +
+        `Best contact: ${contact}\n` +
+        `Service needed: ${service}\n\n` +
+        `Property details:\n${details}\n\n` +
+        `Thanks!`
+      );
+
+      window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+      return false;
+    }
+  </script>
+</body>
+</html>
+
